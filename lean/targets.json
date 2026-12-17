@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-174513-3864-ResidualFinitenessCyclicByFinite",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3430f034a40cbf8515fd49bad1dceb252c34caf2562cf8fb3e183bbff5dd77d1",
+      "source": {
+        "revision": "ea1eaf677b12788d93be265601d720506ca35c88",
+        "path": "README.md",
+        "sha256": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300",
+        "authors": [
+          "N. S. Chernikov"
+        ],
+        "locator": "ConjectureBench, kourovka-main-17-120, statement.text, lines 1 and 2 before the signature",
+        "prior_credit": "N. S. Chernikov posed Problem 17.120 in the Kourovka Notebook. Bespoke Labs supplies the catalog record. Ershov and Jaikin-Zapirain distinguish the subgroup condition here from the one restricted to finitely generated subgroups."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a residually finite group in which every subgroup of infinite index is finite. Must $G$ have a cyclic normal subgroup of finite index?",
+          "title": "A cyclic normal subgroup of finite index in a residually finite group",
+          "value": "Ershov and Jaikin-Zapirain constructed examples showing that testing only finitely generated subgroups is insufficient. Does imposing the condition on every subgroup force a cyclic normal subgroup of finite index?"
+        },
+        "zh": {
+          "statement": "设 $G$ 是剩余有限群，且每个无限指数子群都有限。$G$ 是否一定有有限指数的循环正规子群？",
+          "title": "剩余有限群中无限指数子群的有限性与循环正规子群",
+          "value": "Ershov 和 Jaikin-Zapirain 的例子表明，只检查有限生成子群不足以推出结论。若把条件加在全部子群上，是否就能保证存在有限指数的循环正规子群？"
+        }
+      }
+    }
+  }
 }
