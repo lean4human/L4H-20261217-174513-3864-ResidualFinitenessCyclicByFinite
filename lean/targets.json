@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "3430f034a40cbf8515fd49bad1dceb252c34caf2562cf8fb3e183bbff5dd77d1",
-      "source": {
-        "revision": "ea1eaf677b12788d93be265601d720506ca35c88",
-        "path": "README.md",
-        "sha256": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300",
-        "authors": [
-          "N. S. Chernikov"
-        ],
-        "locator": "ConjectureBench, kourovka-main-17-120, statement.text, lines 1 and 2 before the signature",
-        "prior_credit": "N. S. Chernikov posed Problem 17.120 in the Kourovka Notebook. Bespoke Labs supplies the catalog record. Ershov and Jaikin-Zapirain distinguish the subgroup condition here from the one restricted to finitely generated subgroups."
-      },
       "reading": {
         "en": {
           "statement": "Let $G$ be a residually finite group in which every subgroup of infinite index is finite. Must $G$ have a cyclic normal subgroup of finite index?",
@@ -35,7 +23,43 @@
           "title": "剩余有限群中无限指数子群的有限性与循环正规子群",
           "value": "Ershov 和 Jaikin-Zapirain 的例子表明，只检查有限生成子群不足以推出结论。若把条件加在全部子群上，是否就能保证存在有限指数的循环正规子群？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Every subgroup is tested, including subgroups that have no finite generating set. No restriction to normal subgroups occurs in the hypothesis. The cyclic subgroup in the conclusion must be normal.",
+        "correspondence": {
+          "conclusion": "There exists a normal cyclic subgroup with finite index in the ambient group.",
+          "correspondence": "Negating FiniteIndex expresses infinite index. The type of elements of each such subgroup must be finite. Normality of the cyclic witness makes the coset space a quotient group whose finiteness is expressed by FiniteIndex.",
+          "definitions": "Residual finiteness separates nonidentity elements by finite quotients. A cyclic-by-finite group has a cyclic normal subgroup with finite quotient.",
+          "hypotheses": "For every nonidentity element of $G$, some homomorphism from $G$ to a finite group takes it to a nonidentity element. The condition on indices applies to all subgroups of $G$, including those with no finite generating set. A cyclic group may be trivial.",
+          "reviewer": "site-review-cB8JrGfRoEJz20FZ_O8JVpu2QbqzajkuU6iq_Q0Ge10",
+          "scope": "The question allows every cardinality and makes no assumption on the orders of individual elements.",
+          "source_statement": "Is a residually finite group all of whose subgroups of infinite index are finite\nnecessarily cyclic-by-finite?"
+        },
+        "dependencies": "Mathlib Group.ResiduallyFinite, Subgroup.FiniteIndex, Finite, IsCyclic and Subgroup.Normal.",
+        "domains": "Arbitrary abstract groups, with no finite generation assumption on the group or its subgroups.",
+        "evidence": {
+          "audit_sha256": "853be16a023ab9427daf5f567117f1e6f476762896489993779a25eb400ab940",
+          "owner_pull_request": 1,
+          "proposal_sha256": "88e3b8e512a5a849f96b2d040ac3ff9b8bbab4e328d4096969e194b11ac0ab30"
+        },
+        "nonvacuity": "Finite groups satisfy the hypotheses and admit the trivial subgroup as a witness. The infinite cyclic group is residually finite, and all its nontrivial subgroups have finite index.",
+        "preparer": "site-publication-ea1eaf677b12788d93be265601d720506ca35c88",
+        "reviewer": "site-review-cB8JrGfRoEJz20FZ_O8JVpu2QbqzajkuU6iq_Q0Ge10",
+        "source_sha256": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300",
+        "target_digest": "3430f034a40cbf8515fd49bad1dceb252c34caf2562cf8fb3e183bbff5dd77d1"
+      },
+      "source": {
+        "authors": [
+          "N. S. Chernikov"
+        ],
+        "locator": "ConjectureBench, kourovka-main-17-120, statement.text, lines 1 and 2 before the signature",
+        "path": "README.md",
+        "prior_credit": "N. S. Chernikov posed Problem 17.120 in the Kourovka Notebook. Bespoke Labs supplies the catalog record. Ershov and Jaikin-Zapirain distinguish the subgroup condition here from the one restricted to finitely generated subgroups.",
+        "revision": "ea1eaf677b12788d93be265601d720506ca35c88",
+        "sha256": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300"
+      },
+      "state": "ready",
+      "target_digest": "3430f034a40cbf8515fd49bad1dceb252c34caf2562cf8fb3e183bbff5dd77d1"
     }
   }
 }
