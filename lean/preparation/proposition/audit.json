@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The separating quotient can depend on the element. No single finite faithful image is required.",
+      "clause": "residual",
+      "conclusion": "It restricts the ambient group before the subgroup condition is applied.",
+      "definitions": "Residual finiteness means the intersection of finite index normal subgroups is trivial.",
+      "dependencies": "Group.ResiduallyFinite records the trivial intersection used by the quotient characterization.",
+      "hypotheses": "The class instance supplies separation of each nonidentity element by some finite quotient.",
+      "nonvacuity": "A finite group is separated by its identity map.",
+      "quantifiers": "Every group G is considered at arbitrary universe level.",
+      "scope_and_credit": "This is the opening ambient assumption of the source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both the bottom and top subgroups are in the range.",
+      "clause": "subgroups",
+      "conclusion": "Every H is subject to the ensuing conditional statement.",
+      "definitions": "A subgroup includes the identity and is closed under multiplication and inversion.",
+      "dependencies": "Subgroup G is the complete type of bundled subgroups.",
+      "hypotheses": "There is no finite generation condition on H.",
+      "nonvacuity": "The trivial subgroup in an infinite cyclic group is an example.",
+      "quantifiers": "H ranges over every subgroup of G.",
+      "scope_and_credit": "Restricting to finitely generated subgroups would change the source question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A finite index subgroup may be infinite. In a finite group the premise never holds.",
+      "clause": "index",
+      "conclusion": "The carrier of H must be finite.",
+      "definitions": "FiniteIndex means the natural index is nonzero, since infinite index is represented by zero.",
+      "dependencies": "Subgroup.FiniteIndex and Finite distinguish coset count from carrier size.",
+      "hypotheses": "Negation of FiniteIndex selects precisely the infinite index case.",
+      "nonvacuity": "The identity subgroup of an infinite cyclic group has infinite index and one element.",
+      "quantifiers": "For each H the premise tests its index in G.",
+      "scope_and_credit": "This implication gives the full restriction from the two source lines.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "C may be trivial in finite groups and the entire group in cyclic cases.",
+      "clause": "cyclic",
+      "conclusion": "The cyclic subgroup is normal and has finite index.",
+      "definitions": "Cyclic-by-finite means cyclic normal kernel and finite quotient.",
+      "dependencies": "IsCyclic on the subgroup carrier, Subgroup.Normal and Subgroup.FiniteIndex express the extension.",
+      "hypotheses": "Both ambient premises precede this existential.",
+      "nonvacuity": "The entire infinite cyclic group has index one and is normal.",
+      "quantifiers": "One subgroup C simultaneously witnesses all three properties.",
+      "scope_and_credit": "The final term of the question has the kernel and quotient in this order.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "88e3b8e512a5a849f96b2d040ac3ff9b8bbab4e328d4096969e194b11ac0ab30",
+  "repository": "lean4human/L4H-20261217-174513-3864-ResidualFinitenessCyclicByFinite",
+  "reviewer_operation": "site-review-cB8JrGfRoEJz20FZ_O8JVpu2QbqzajkuU6iq_Q0Ge10",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All ambient restrictions, the universal range of subgroups, the conditional test of index and the normal cyclic witness with finite quotient are covered. No periodicity, infinitude or finite generation is added.",
+  "source_digest": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300",
+  "target_id": "proposition"
+}
