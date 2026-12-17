@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "residually finite group",
+      "id": "residual",
+      "lean_fragment": "[Group.ResiduallyFinite G]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all of whose subgroups",
+      "id": "subgroups",
+      "lean_fragment": "∀ H : Subgroup G",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "subgroups of infinite index are finite",
+      "id": "index",
+      "lean_fragment": "¬ H.FiniteIndex → Finite H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cyclic-by-finite",
+      "id": "cyclic",
+      "lean_fragment": "∃ C : Subgroup G, IsCyclic C ∧ C.Normal ∧ C.FiniteIndex",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-ea1eaf677b12788d93be265601d720506ca35c88",
+  "reading": {
+    "en": {
+      "contribution": "Ershov and Jaikin-Zapirain constructed examples showing that testing only finitely generated subgroups is insufficient. Does imposing the condition on every subgroup force a cyclic normal subgroup of finite index?",
+      "credit": "N. S. Chernikov posed Problem 17.120 in the Kourovka Notebook. Bespoke Labs supplies the catalog record. Ershov and Jaikin-Zapirain distinguish the subgroup condition here from the one restricted to finitely generated subgroups.",
+      "motivation": "Can the absence of infinite subgroups of infinite index determine the structure of a group whose elements can be separated by finite quotients?",
+      "statement": "Let $G$ be a residually finite group in which every subgroup of infinite index is finite. Must $G$ have a cyclic normal subgroup of finite index?",
+      "title": "A cyclic normal subgroup of finite index in a residually finite group"
+    },
+    "zh": {
+      "contribution": "Ershov 和 Jaikin-Zapirain 的例子表明，只检查有限生成子群不足以推出结论。若把条件加在全部子群上，是否就能保证存在有限指数的循环正规子群？",
+      "credit": "N. S. Chernikov 在《考罗夫卡笔记》第 17.120 题提出此问。单题目录由 Bespoke Labs 提供。Ershov 和 Jaikin-Zapirain 区分了对所有子群和仅对有限生成子群施加的两种条件。",
+      "motivation": "若有限商能区分不同元素，且没有无限子群具有无限指数，能由此确定群的结构吗？",
+      "statement": "设 $G$ 是剩余有限群，且每个无限指数子群都有限。$G$ 是否一定有有限指数的循环正规子群？",
+      "title": "剩余有限群中无限指数子群的有限性与循环正规子群"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-174513-3864-ResidualFinitenessCyclicByFinite",
+  "review_scope": {
+    "boundary_cases": "Every subgroup is tested, including subgroups that have no finite generating set. No restriction to normal subgroups occurs in the hypothesis. The cyclic subgroup in the conclusion must be normal.",
+    "correspondence": {
+      "conclusion": "There exists a normal cyclic subgroup with finite index in the ambient group.",
+      "correspondence": "Negating FiniteIndex expresses infinite index. The type of elements of each such subgroup must be finite. Normality of the cyclic witness makes the coset space a quotient group whose finiteness is expressed by FiniteIndex.",
+      "definitions": "Residual finiteness separates nonidentity elements by finite quotients. A cyclic-by-finite group has a cyclic normal subgroup with finite quotient.",
+      "hypotheses": "For every nonidentity element of $G$, some homomorphism from $G$ to a finite group takes it to a nonidentity element. The condition on indices applies to all subgroups of $G$, including those with no finite generating set. A cyclic group may be trivial.",
+      "reviewer": "site-review-cB8JrGfRoEJz20FZ_O8JVpu2QbqzajkuU6iq_Q0Ge10",
+      "scope": "The question allows every cardinality and makes no assumption on the orders of individual elements.",
+      "source_statement": "Is a residually finite group all of whose subgroups of infinite index are finite\nnecessarily cyclic-by-finite?"
+    },
+    "dependencies": "Mathlib Group.ResiduallyFinite, Subgroup.FiniteIndex, Finite, IsCyclic and Subgroup.Normal.",
+    "domains": "Arbitrary abstract groups, with no finite generation assumption on the group or its subgroups.",
+    "nonvacuity": "Finite groups satisfy the hypotheses and admit the trivial subgroup as a witness. The infinite cyclic group is residually finite, and all its nontrivial subgroups have finite index.",
+    "preparer": "site-publication-ea1eaf677b12788d93be265601d720506ca35c88",
+    "reviewer": "site-review-cB8JrGfRoEJz20FZ_O8JVpu2QbqzajkuU6iq_Q0Ge10",
+    "source_sha256": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300",
+    "target_digest": "3430f034a40cbf8515fd49bad1dceb252c34caf2562cf8fb3e183bbff5dd77d1"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "N. S. Chernikov"
+    ],
+    "locator": "ConjectureBench, kourovka-main-17-120, statement.text, lines 1 and 2 before the signature",
+    "path": "README.md",
+    "prior_credit": "N. S. Chernikov posed Problem 17.120 in the Kourovka Notebook. Bespoke Labs supplies the catalog record. Ershov and Jaikin-Zapirain distinguish the subgroup condition here from the one restricted to finitely generated subgroups.",
+    "revision": "ea1eaf677b12788d93be265601d720506ca35c88",
+    "sha256": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300"
+  },
+  "source_digest": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300",
+  "sources": {
+    "README.md": {
+      "sha256": "c2ebd638d98ea3a9de629acd962f62d2d68238db284b1464c7ad0314dae50300"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.ResiduallyFinite\nimport Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∀ (G : Type*) [Group G] [Group.ResiduallyFinite G],\n    (∀ H : Subgroup G, ¬ H.FiniteIndex → Finite H) →\n    ∃ C : Subgroup G, IsCyclic C ∧ C.Normal ∧ C.FiniteIndex",
+    "state": "preparing",
+    "target_digest": "3430f034a40cbf8515fd49bad1dceb252c34caf2562cf8fb3e183bbff5dd77d1"
+  },
+  "target_id": "proposition"
+}
