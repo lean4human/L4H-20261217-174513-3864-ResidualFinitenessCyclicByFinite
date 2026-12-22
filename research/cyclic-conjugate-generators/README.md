@@ -6,6 +6,12 @@ Write $a_j=x^{-j}yx^j$. The $j$th conjugate of $y^{-1}x^{-1}yx$ is $a_j^{-1}a_{j
 
 At $m=3$, use the group $\mathbb F_2^3\rtimes C_3$ with $x$ acting by a cyclic shift and $y$ the first coordinate vector. Label the coordinate basis in the order given by the successive inverse shifts. The three orbit points are then $e_0,e_1,e_2$. The first two differences $e_0+e_1$ and $e_1+e_2$ are independent, and their sum is the last difference $e_2+e_0$. The generated subgroup has four elements, so two generators are necessary on this input.
 
+## Finite conjugacy orbit
+
+The same generator bound holds if $x^m$ commutes with $y$. The ordered product is still one because $x^{-m}yx^m=y$. Also $x^m$ commutes with $x$ and $y$, so it commutes with $y^{-1}x^{-1}yx$. Reducing any integer conjugating exponent modulo $m$ therefore preserves the conjugate.
+
+For example, replace $C_3$ in the example above with an infinite cyclic group acting by the same rotation. The element $x$ then has infinite order because its image in the cyclic quotient is a generator. Its third power fixes $y$ by conjugation. The successive differences in the base group are unchanged and two generators are still necessary.
+
 ## Verification
 
 Run `lean --trust=0 -DwarningAsError=true CyclicConjugates.lean` with Lean 4.35.0 and Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679`. The audits list only `propext`, `Classical.choice` and `Quot.sound`. The general existence question remains open. Original files in this directory are available under CC BY 4.0. [Frozen target](../../lean/targets/proposition/Target.lean) · [License](https://creativecommons.org/licenses/by/4.0/)
